@@ -31,7 +31,7 @@
 <p>
 本アプリは、<strong>開発者が個人を特定できる情報を収集しません</strong>。
 アカウント登録は不要で、氏名・メールアドレス・電話番号・位置情報・連絡先・写真などを取得することはありません。
-広告は表示せず、分析ツールも組み込んでいません。
+広告は表示しません。アプリの改善のために、個人を特定できない匿名の利用状況だけを収集します（第2章の後半）。
 </p>
 
 <h2>2. 「みんなの選び方」の集計（思考実験）</h2>
@@ -53,11 +53,25 @@
   <li>送った記録は、集計（選択肢ごとの人数）を表示するためにだけ使います。</li>
 </ul>
 
+<h3>匿名の利用状況</h3>
+<p>
+アプリの改善のために、どの画面や語が開かれたか、4コマ・クイズ・思考実験・診断を終えたか、購入画面の表示や購入・復元があったかを、
+匿名のイベントとして収集します。あわせて、機種の種類、OSバージョン、アプリバージョン、言語設定（ロケール）が送られます。
+<strong>思考実験や診断で選んだ答え、診断の結果は、このイベントには含めません。</strong>
+</p>
+<p>
+これらのデータは、プライバシー保護を目的に設計された分析サービス
+<a href="https://aptabase.com" target="_blank" rel="noopener">Aptabase</a>
+を通じて処理され、米国のサーバーに保存されます。端末やユーザーを識別するIDは使わず（セッションのIDはアプリを起動するたびに変わります）、
+個人の特定やユーザーごとの追跡には利用できません。
+IPアドレスはおおまかな地域（国）を調べるためだけに使われ、保存されません。
+</p>
+
 <h2>3. 端末内にだけ保存する情報</h2>
 <p>
 学んだ語、お気に入り、試験の設定、診断の結果、購入状態、思考実験で自分が選んだ答えの控えなどは、
 <strong>お使いの端末の中だけ</strong>（UserDefaults、およびウィジェットと共有するApp Group）に保存されます。
-これらが開発者のサーバーや第三者に送られることはありません。アプリを削除すると、これらの情報も削除されます。
+これらの中身が開発者のサーバーや第三者に送られることはありません（第2章の送信を除きます）。アプリを削除すると、これらの情報も削除されます。
 </p>
 
 <h2>4. 絵のダウンロード</h2>
@@ -84,7 +98,7 @@ iOS 26以上では、きれいな絵をAppleのサーバー（Background Assets�
 
 <h2>7. 第三者への提供</h2>
 <p>
-第2章のCloudKit（Apple）への送信を除き、利用者に関する情報を第三者に提供・販売することはありません。
+第2章のCloudKit（Apple）への送信とAptabaseによる処理を除き、利用者に関する情報を第三者に提供・販売することはありません。
 </p>
 
 <h2>8. お子様のプライバシー</h2>
@@ -121,7 +135,7 @@ This Privacy Policy describes how the iOS application “Philosophy in 4 Panels�
 <p>
 The developer <strong>does not collect any information that can identify you</strong>.
 No account is required, and we never collect your name, email address, phone number,
-location, contacts, or photos. The App shows no ads and includes no analytics tools.
+location, contacts, or photos. The App shows no ads. To improve the App, we collect only anonymous usage data that cannot identify you (see the second half of Section 2).
 </p>
 
 <h2>2. Tallying “How Everyone Chose” (Thought Experiments)</h2>
@@ -143,11 +157,27 @@ In the App’s thought experiments, the answers you choose are sent <strong>anon
   <li>The records are used only to display the tallies (the number of people per option).</li>
 </ul>
 
+<h3>Anonymous Usage Data</h3>
+<p>
+To improve the App, we collect anonymous events: which screens and terms are opened, whether a comic, quiz, thought experiment
+or the thinker-type quiz was completed, and whether the purchase screen was shown or a purchase or restore took place.
+The device model, OS version, app version and language setting (locale) are sent along with them.
+<strong>The answers you choose in thought experiments and in the thinker-type quiz, and your quiz result, are not included in these events.</strong>
+</p>
+<p>
+This data is processed by
+<a href="https://aptabase.com" target="_blank" rel="noopener">Aptabase</a>,
+a privacy-first analytics service, and stored on servers in the United States. No device or user
+identifiers are used (the session ID changes every time the app starts), so the data cannot be used
+to identify or track individual users. IP addresses are used only to look up an approximate region
+(country) and are not stored.
+</p>
+
 <h2>3. Information Stored Only on Your Device</h2>
 <p>
 Words you have learned, favorites, exam settings, quiz results, purchase status, and a copy of your own answers in thought experiments
 are stored <strong>only on your device</strong> (in UserDefaults and the App Group shared with the widget).
-They are never sent to the developer’s servers or to any third party, and they are deleted when you delete the App.
+Their contents are never sent to the developer’s servers or to any third party (other than as described in Section 2), and they are deleted when you delete the App.
 </p>
 
 <h2>4. Artwork Downloads</h2>
@@ -175,7 +205,7 @@ shared with the developer. Payments are subject to
 
 <h2>7. Sharing with Third Parties</h2>
 <p>
-Other than sending data to CloudKit (Apple) as described in Section 2, we do not sell or share information about you with any third party.
+Other than sending data to CloudKit (Apple) and the processing by Aptabase described in Section 2, we do not sell or share information about you with any third party.
 </p>
 
 <h2>8. Children’s Privacy</h2>

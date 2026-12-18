@@ -12,7 +12,8 @@
 
 構成と文面は姉妹アプリの `behavioraleconlab-legal` を元にしている。違いは次のとおり。
 
-- 広告・分析ツール（Aptabase 等）・感想送信は無い。
+- 広告・感想送信は無い。分析は Aptabase（匿名の利用イベント。2026-12-18 に追加、送信の入口は `RinriZukan/Core/Services/Analytics.swift`）。
+  思考実験・診断の答えと診断の結果はイベントに入れない。送るイベントを増やしたら、プライバシーポリシー2章の後半も直す。
 - 思考実験の答えは CloudKit の公開データベース（`ExperimentVote`: 実験ID・問いの番号・選んだ番号）へ匿名で送る
   （`RinriZukan/Core/Services/ExperimentTally.swift`）。iCloud 未サインインの端末では送らない。記録に付く匿名の作成者IDもポリシーに書いてある。
   送る項目を増やしたら、プライバシーポリシー2章の表も直す。
